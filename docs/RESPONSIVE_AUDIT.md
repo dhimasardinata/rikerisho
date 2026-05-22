@@ -15,6 +15,7 @@ Audit ini dibuat untuk memastikan generator `履歴書 / 職務経歴書` tidak 
 
 - `public/index.html`
   - Sudah ada viewport meta.
+  - Ada meta `Content-Security-Policy` agar proteksi tetap aktif di GitHub Pages.
   - Script dan stylesheet eksternal, bukan inline event handler.
 
 - `public/styles.css`
@@ -28,7 +29,7 @@ Audit ini dibuat untuk memastikan generator `履歴書 / 職務経歴書` tidak 
   - `X-Content-Type-Options: nosniff`
   - `Referrer-Policy: strict-origin-when-cross-origin`
   - `Permissions-Policy: camera=(), microphone=(), geolocation=()`
-  - `Content-Security-Policy` membatasi script/style ke same-origin, image ke same-origin/data/blob, dan koneksi translator ke HTTPS.
+  - `Content-Security-Policy` membatasi script/style ke same-origin, image ke same-origin/data/blob, dan koneksi translator ke HTTPS atau endpoint lokal saat development.
 
 ## Verifikasi Lokal
 
